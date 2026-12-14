@@ -11,19 +11,65 @@ header{position:sticky;top:0;z-index:10;background:#f7eddfed;backdrop-filter:blu
 .hero{display:grid;grid-template-columns:1fr 1.08fr;align-items:center;gap:28px;padding:34px 0 42px}.hero-copy .eyebrow,.eyebrow{color:var(--gold);font-size:12px;font-weight:800;letter-spacing:3px;text-transform:uppercase}.hero h1{font:700 clamp(38px,5vw,64px)/1.02 Georgia,serif;margin:18px 0 16px;max-width:540px}.hero p{font-size:18px;line-height:1.6;color:var(--muted);max-width:490px}.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}.hero-photo{height:440px;overflow:hidden;border-radius:48% 18px 18px 48%;border:9px solid #f9efdf;box-shadow:var(--shadow)}.hero-photo img{width:100%;height:100%;object-fit:cover}
 .section{padding:38px 0 54px}.section-head{text-align:center;margin:0 auto 28px;max-width:650px}.section h2{font:700 clamp(30px,4vw,44px) Georgia,serif;margin:10px 0}.section-head p{color:var(--muted);line-height:1.6}.products{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.product{background:var(--paper);border:1px solid var(--line);border-radius:22px;overflow:hidden;box-shadow:var(--shadow);transition:transform .2s}.product:hover{transform:translateY(-4px)}.product img{width:100%;height:230px;display:block;object-fit:cover}.product-body{padding:20px}.number{display:inline-block;background:#ead4ad;color:#573b1d;border-radius:99px;padding:7px 12px;font-size:12px;font-weight:800;letter-spacing:1px}.product h3{font:700 25px Georgia,serif;margin:14px 0 8px}.product p{color:var(--muted);line-height:1.55;min-height:48px}.product a{color:var(--gold);font-weight:800;display:inline-block;margin-top:8px}
 .benefits{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:10px 0 54px}.benefit{background:#efe0c8;border:1px solid var(--line);border-radius:16px;padding:18px;text-align:center;font-weight:700}.benefit span{display:block;font-size:25px;margin-bottom:7px}.contact{background:#302417;color:#fff4e4;border-radius:24px;padding:34px;text-align:center;margin-bottom:48px}.contact p{color:#ddcdb4;line-height:1.6}.contact .btn{margin:8px}.footer{text-align:center;padding:22px;color:var(--muted);font-size:13px;border-top:1px solid var(--line)}
+
+.order-box{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:28px;box-shadow:var(--shadow);margin:0 0 48px}
+.order-box h2{font:700 clamp(28px,4vw,40px) Georgia,serif;text-align:center;margin:8px 0}
+.order-box .intro{text-align:center;color:var(--muted);line-height:1.6}
+.order-form{display:grid;grid-template-columns:1fr 1fr;gap:14px;max-width:760px;margin:22px auto 0}
+.order-form label{display:block;font-size:14px;font-weight:700;color:var(--ink)}
+.order-form input,.order-form select,.order-form textarea{display:block;width:100%;margin-top:7px;padding:14px;border:1px solid var(--line);border-radius:12px;background:#fffdf8;color:var(--ink);font:inherit}
+.order-form textarea{min-height:100px;resize:vertical}
+.order-form .full{grid-column:1/-1}
+.order-form button{border:0;cursor:pointer;font:inherit}
+.form-note{text-align:center;color:var(--muted);font-size:13px;margin:12px 0 0}
+@media(max-width:600px){.order-box{padding:22px 16px}.order-form{grid-template-columns:1fr}.order-form .full{grid-column:auto}}
+
 @media(max-width:760px){.nav{min-height:66px}.brand{font-size:18px}.brand-mark{width:36px;height:36px}.nav .btn{padding:11px 14px;font-size:13px}.hero{grid-template-columns:1fr;gap:20px;padding-top:28px}.hero h1{font-size:43px}.hero p{font-size:16px}.hero-photo{height:290px;border-radius:22px;border-width:5px;order:-1}.products{grid-template-columns:1fr;gap:16px}.product{display:grid;grid-template-columns:42% 1fr}.product img{height:100%;min-height:210px}.product-body{padding:16px}.product h3{font-size:21px}.product p{font-size:14px;min-height:0}.benefits{grid-template-columns:1fr;gap:9px}.benefit{padding:14px}.contact{padding:26px 18px}}
 </style></head>
 <body>
-<header><div class="wrap nav"><a class="brand" href="#top"><span class="brand-mark">▤</span><span>JALYUZI<br>PREMIUM</span></a><a class="btn" href="https://t.me/jalyuzibuhara" target="_blank" rel="noopener">✈ Telegram guruh</a></div></header>
+<header><div class="wrap nav"><a class="brand" href="#top"><span class="brand-mark">▤</span><span>JALYUZI<br>PREMIUM</span></a><a class="btn" href="#buyurtma">Buyurtma qoldirish</a></div></header>
 <main id="top" class="wrap">
-<section class="hero"><div class="hero-copy"><div class="eyebrow">Uyingiz uchun nafis tanlov</div><h1>Jalyuzi — zamonaviy va qulay yechim!</h1><p>Uy va ofis uchun sifatli jalyuzilar bilan makoningizni yanada go‘zal qiling. O‘lchov, tanlov va buyurtma bo‘yicha biz bilan bog‘laning.</p><div class="hero-actions"><a class="btn" href="https://t.me/jalyuzibuhara" target="_blank" rel="noopener">✈ Telegramdagi rasmlarni ko‘rish</a><a class="btn light" href="#turlar">Jalyuzi turlari</a></div></div><div class="hero-photo"><img src="hero-living.jpg" alt="Zamonaviy xonadagi vertikal jalyuzilar"></div></section>
+<section class="hero"><div class="hero-copy"><div class="eyebrow">Uyingiz uchun nafis tanlov</div><h1>Jalyuzi — zamonaviy va qulay yechim!</h1><p>Uy va ofis uchun sifatli jalyuzilar bilan makoningizni yanada go‘zal qiling. O‘lchov, tanlov va buyurtma bo‘yicha biz bilan bog‘laning.</p><div class="hero-actions"><a class="btn" href="https://t.me/jalyuzibuhara" target="_blank" rel="noopener">✈ Telegramdagi rasmlarni ko‘rish</a><a class="btn light" href="#turlar">Jalyuzi turlari</a></div></div><div class="hero-photo"><img src="images/hero-living.jpg" alt="Zamonaviy xonadagi vertikal jalyuzilar"></div></section>
 <section class="section" id="turlar"><div class="section-head"><div class="eyebrow">Mahsulotlarimiz</div><h2>Jalyuzi turlari</h2><p>Har bir xona uchun mos uslubni tanlang. Namunalar va haqiqiy ishlarimizni Telegram guruhimizda ham ko‘rishingiz mumkin.</p></div>
 <div class="products">
-<article class="product"><img src="vertical.jpg" alt="Yorug‘ xonada vertikal jalyuzi"><div class="product-body"><span class="number">01 / VERTIKAL</span><h3>Vertikal jalyuzi</h3><p>Katta deraza, zal va ofislar uchun qulay va nafis yechim.</p><a href="https://t.me/jalyuzibuhara" target="_blank" rel="noopener">Telegramdagi rasmlarni ko‘rish →</a></div></article>
-<article class="product"><img src="horizontal.jpg" alt="Derazada gorizontal jalyuzi"><div class="product-body"><span class="number">02 / GORIZONTAL</span><h3>Gorizontal jalyuzi</h3><p>Yorug‘likni boshqarish uchun ixcham va amaliy tanlov.</p><a href="https://t.me/jalyuzibuhara" target="_blank" rel="noopener">Telegramdagi rasmlarni ko‘rish →</a></div></article>
-<article class="product"><img src="roller.jpg" alt="Derazada rulon jalyuzi"><div class="product-body"><span class="number">03 / RULON</span><h3>Rulon jalyuzi</h3><p>Sodda, zamonaviy va kundalik foydalanish uchun qulay.</p><a href="https://t.me/jalyuzibuhara" target="_blank" rel="noopener">Telegramdagi rasmlarni ko‘rish →</a></div></article>
+<article class="product"><img src="images/vertical.jpg" alt="Yorug‘ xonada vertikal jalyuzi"><div class="product-body"><span class="number">01 / VERTIKAL</span><h3>Vertikal jalyuzi</h3><p>Katta deraza, zal va ofislar uchun qulay va nafis yechim.</p><a href="https://t.me/jalyuzibuhara" target="_blank" rel="noopener">Telegramdagi rasmlarni ko‘rish →</a></div></article>
+<article class="product"><img src="images/horizontal.jpg" alt="Derazada gorizontal jalyuzi"><div class="product-body"><span class="number">02 / GORIZONTAL</span><h3>Gorizontal jalyuzi</h3><p>Yorug‘likni boshqarish uchun ixcham va amaliy tanlov.</p><a href="https://t.me/jalyuzibuhara" target="_blank" rel="noopener">Telegramdagi rasmlarni ko‘rish →</a></div></article>
+<article class="product"><img src="images/roller.jpg" alt="Derazada rulon jalyuzi"><div class="product-body"><span class="number">03 / RULON</span><h3>Rulon jalyuzi</h3><p>Sodda, zamonaviy va kundalik foydalanish uchun qulay.</p><a href="https://t.me/jalyuzibuhara" target="_blank" rel="noopener">Telegramdagi rasmlarni ko‘rish →</a></div></article>
 </div></section>
 <div class="benefits"><div class="benefit"><span>✦</span>Sifatli mahsulotlar</div><div class="benefit"><span>➜</span>Tezkor xizmat</div><div class="benefit"><span>☎</span>Professional maslahat</div></div>
+
+<section class="order-box" id="buyurtma">
+  <div class="eyebrow" style="text-align:center">Buyurtma qoldirish</div>
+  <h2>Jalyuzingizni birga tanlaymiz</h2>
+  <p class="intro">Ma’lumotlaringizni yozing. Tugmani bossangiz, tayyor buyurtma xabari Telegram’da ochiladi.</p>
+  <form class="order-form" id="orderForm">
+    <label>Ismingiz<input name="name" required placeholder="Ismingiz"></label>
+    <label>Telefon raqamingiz<input name="phone" required type="tel" placeholder="+998 __ ___ __ __"></label>
+    <label>Jalyuzi turi<select name="type" required><option value="">Tanlang</option><option>Vertikal jalyuzi</option><option>Gorizontal jalyuzi</option><option>Rulon jalyuzi</option></select></label>
+    <label>O‘lcham<input name="size" placeholder="Masalan: 2 × 1.5 metr"></label>
+    <label class="full">Qo‘shimcha izoh<textarea name="note" placeholder="Rang, manzil yoki boshqa istaklaringiz"></textarea></label>
+    <div class="full" style="text-align:center"><button class="btn" type="submit">✈ Buyurtmani Telegramga yuborish</button></div>
+  </form>
+  <p class="form-note">Telegram ochilgach, xabarni o‘zingiz “Yuborish” tugmasi bilan tasdiqlaysiz.</p>
+</section>
+
 <section class="contact"><div class="eyebrow">Biz bilan bog‘laning</div><h2>Buyurtma berishga tayyormisiz?</h2><p>Jalyuzi turi, o‘lcham va narx bo‘yicha ma’lumot olish uchun Telegram orqali yozing.</p><a class="btn" href="https://t.me/jalyuzibuhara" target="_blank" rel="noopener">✈ @jalyuzibuhara</a><a class="btn light" href="https://t.me/JalyuziPremiumBuxoroBot" target="_blank" rel="noopener">Botga yozish</a></section>
 </main><footer class="footer">© 2026 JALYUZI PREMIUM · Barcha huquqlar himoyalangan</footer>
+
+<script>
+document.getElementById('orderForm').addEventListener('submit', function(e){
+  e.preventDefault();
+  const f = new FormData(this);
+  const msg = [
+    'YANGI BUYURTMA — JALYUZI PREMIUM',
+    'Ism: ' + (f.get('name') || ''),
+    'Telefon: ' + (f.get('phone') || ''),
+    'Jalyuzi turi: ' + (f.get('type') || ''),
+    'O‘lcham: ' + (f.get('size') || 'Ko‘rsatilmagan'),
+    'Izoh: ' + (f.get('note') || 'Yo‘q')
+  ].join('\n');
+  window.open('https://t.me/jalyuzibuhara?text=' + encodeURIComponent(msg), '_blank');
+});
+</script>
+
 </body></html>
